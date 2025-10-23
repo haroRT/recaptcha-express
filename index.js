@@ -13,7 +13,7 @@ const GOOGLE_CREDENTIALS = process.env.GOOGLE_APPLICATION_CREDENTIALS;
 // Tạo client để gọi Google API
 const client = new RecaptchaEnterpriseServiceClient({
     keyFilename: GOOGLE_CREDENTIALS,
-  });ç
+  });
 
 app.post('/verify-recaptcha', async (req, res) => {
   const token = req.body.token;
